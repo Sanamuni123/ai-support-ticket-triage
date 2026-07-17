@@ -1,0 +1,11 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+*.iws
+out/
+.mvn/wrapper/maven-wrapper.jar
+.vscode/
+.env
+HELP.md

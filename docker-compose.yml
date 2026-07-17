@@ -1,0 +1,8 @@
+services:
+  triage-service:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:?ANTHROPIC_API_KEY must be set}
+      CLAUDE_MODEL: ${CLAUDE_MODEL:-claude-haiku-4-5}
